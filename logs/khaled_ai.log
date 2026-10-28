@@ -1,0 +1,30 @@
+2026-09-29 23:55:25,731 | INFO     | khaled_ai.main | =======================================================
+2026-09-29 23:55:25,731 | INFO     | khaled_ai.main | Khaled AI Desktop Agent v1.0 - Khaled Salman © 2026
+2026-09-29 23:55:25,758 | INFO     | khaled_ai.db | Database initialized at C:\KhaledAI\data\khaled_ai.db
+2026-09-29 23:55:26,230 | INFO     | khaled_ai.sysinfo | Device: ? ? | CPU: Intel64 Family 6 Model 141 Stepping 1, GenuineIntel | GPU: [] | RAM: None GB
+2026-09-29 23:55:26,230 | INFO     | khaled_ai.main | Bootstrap OK
+2026-09-29 23:55:26,230 | INFO     | khaled_ai.commands | Command engine loop started
+2026-09-29 23:55:26,380 | INFO     | khaled_ai.main | TTS: available
+2026-09-29 23:55:26,380 | INFO     | khaled_ai.main | Voice service: RUNNING
+2026-09-29 23:55:26,475 | INFO     | khaled_ai.main | Example Tools registered: tell_time
+2026-09-29 23:55:26,475 | INFO     | khaled_ai.plugins | Plugin loaded: example_plugin
+2026-09-29 23:55:26,475 | INFO     | khaled_ai.main | Plugins loaded: ['Example Tools']
+2026-09-29 23:55:26,633 | INFO     | khaled_ai.tray | Tray icon active
+2026-09-29 23:55:27,380 | ERROR    | khaled_ai.main | Dashboard unavailable (tuple index out of range) - headless mode
+2026-09-29 23:55:27,380 | INFO     | khaled_ai.main | Headless mode - services running. Ctrl+C to exit.
+2026-09-29 23:55:28,140 | INFO     | khaled_ai.voice | Voice IDLE - listening for wake word 'يا خالد'
+2026-10-01 17:21:01,610 | INFO     | khaled_ai.main | =======================================================
+2026-10-01 17:21:01,610 | INFO     | khaled_ai.main | Khaled AI Desktop Agent v1.0 - Khaled Salman © 2026
+2026-10-01 17:21:01,626 | INFO     | khaled_ai.db | Database initialized at C:\KhaledAI\data\khaled_ai.db
+2026-10-01 17:21:01,674 | INFO     | khaled_ai.sysinfo | Device: ? ? | CPU: Intel64 Family 6 Model 141 Stepping 1, GenuineIntel | GPU: [] | RAM: None GB
+2026-10-01 17:21:01,674 | INFO     | khaled_ai.main | Bootstrap OK
+2026-10-01 17:21:01,674 | INFO     | khaled_ai.commands | Command engine loop started
+2026-10-01 17:21:01,857 | INFO     | khaled_ai.main | TTS: available
+2026-10-01 17:21:01,857 | INFO     | khaled_ai.main | Voice service: RUNNING
+2026-10-01 17:21:01,871 | INFO     | khaled_ai.main | Example Tools registered: tell_time
+2026-10-01 17:21:01,871 | INFO     | khaled_ai.plugins | Plugin loaded: example_plugin
+2026-10-01 17:21:01,871 | INFO     | khaled_ai.main | Plugins loaded: ['Example Tools']
+2026-10-01 17:21:02,102 | INFO     | khaled_ai.tray | Tray icon active
+2026-10-01 17:21:03,379 | ERROR    | khaled_ai.main | Dashboard unavailable (main thread is not in main loop) - headless mode
+2026-10-01 17:21:03,379 | INFO     | khaled_ai.main | Headless mode - services running. Ctrl+C to exit.
+2026-10-01 17:21:03,687 | INFO     | khaled_ai.voice | Voice IDLE - listening for wake word 'يا خالد'

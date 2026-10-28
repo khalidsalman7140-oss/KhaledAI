@@ -1,0 +1,25 @@
+# Khaled AI Desktop Agent - Dependencies
+# Core
+python-dotenv>=1.0.0
+
+# UI (Phase 2)
+customtkinter>=5.2.2
+
+# Audio (Phase 3-4)
+SpeechRecognition>=3.10.0
+pyttsx3>=2.90
+PyAudio>=0.2.13; platform_system == "Windows"
+
+# Windows control (Phase 6, 8, 9)
+pyautogui>=0.9.54
+pynput>=1.7.6
+pywin32>=306; platform_system == "Windows"
+
+# Computer Vision (Phase 10-11)
+opencv-python>=4.8.0
+mediapipe>=0.10.5
+Pillow>=10.0.0
+mss>=9.0.1
+
+# Optional - Telegram (Phase 16)
+# requests>=2.31.0
